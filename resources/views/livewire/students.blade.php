@@ -32,7 +32,9 @@
                     @error('course_id') <p class="mt-2 text-sm text-rose-600">{{ $message }}</p> @enderror
                 </div>
 
-                <button wire:click="addStudent" class="inline-flex items-center justify-center rounded-2xl bg-sky-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-sky-700 focus:outline-none focus:ring-2 focus:ring-sky-500 focus:ring-offset-2">Add Student</button>
+                <button wire:click="addStudent" class="inline-flex items-center
+        justify-center px-5 py-3 
+        text-sm font-semibold text-black transition border">Add Student</button>
             </div>
 
             <div class="rounded-3xl bg-slate-50 p-6">
@@ -57,7 +59,9 @@
                                         <td class="px-4 py-4">{{ $student->email }}</td>
                                         <td class="px-4 py-4">{{ $student->course?->name ?? '—' }}</td>
                                         <td class="px-4 py-4">
-                                            <button wire:click="deleteStudent({{ $student->id }})" class="rounded-2xl bg-rose-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-rose-700">Delete</button>
+                                            <button wire:click="deleteStudent({{ $student->id }})" class="inline-flex items-center
+        justify-center px-5 py-3 
+        text-sm font-semibold text-black transition border">Delete</button>
                                         </td>
                                     </tr>
                                 @endforeach
